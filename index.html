@@ -9,7 +9,7 @@
       content="Mark Otto, Jacob Thornton, and Bootstrap contributors"
     />
     <meta name="generator" content="Astro v5.13.2" />
-    <title>Cover Template · Bootstrap v5.3</title>
+    <title>Sistema de Gestão de Academia</title>
     <link
       rel="canonical"
       href="https://getbootstrap.com/docs/5.3/examples/cover/"
@@ -18,7 +18,6 @@
     <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="cover.css" rel="stylesheet" />
-    
   </head>
   <body class="d-flex h-100 text-center text-bg-dark">
     <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
@@ -48,30 +47,87 @@
     </svg>
     <div
       class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle"
-    >
-     
-  
-    </div>
+    ></div>
     <div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
       <header class="mb-auto">
         <div>
-          <h3 class="float-md-start mb-0">Cover</h3>
+          <h3 class="float-md-start mb-0">Black Edition Gym</h3>
           <nav class="nav nav-masthead justify-content-center float-md-end">
             <a
-              class="nav-link fw-bold py-1 px-0 active"
+              class="nav-link fw-bold py-2 px-0 active"
               aria-current="page"
-              href="#"
-              >Home</a
-            >
-            <a class="nav-link fw-bold py-1 px-0" href="#">Features</a>
-            <a class="nav-link fw-bold py-1 px-0" href="#">Contact</a>
+              href="index.html"
+              >Home
+            </a>
+
+            <!-- Menus de navegação para as páginas de cadastro de Clientes e Instrutores -->
+            <!-- Início Nav Cliente -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Cliente
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="cadastrar_cliente.html"
+                    >Cadastrar Cliente</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="listar_clientes.html"
+                    >Listar Cliente</a
+                  >
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+              </ul>
+            </li>
+            <li class="nav-item"></li>
+            <!-- // FIM Nav Cliente -->
+
+            <!-- Início Nav Instrutor -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Instrutor
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="cadastrar_instrutor.html"
+                    >Cadastrar Instrutor</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="listar_instrutores.html"
+                    >Listar Instrutores</a
+                  >
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+              </ul>
+            </li>
+            <li class="nav-item"></li>
+            <!-- // FIM Nav Instrutor -->
           </nav>
         </div>
       </header>
       <main class="px-3">
         <h1>Black Edition Gym</h1>
         <p class="lead">
-          A Black Edition Gym é uma academia moderna, criada para quem busca superar limites e alcançar a sua melhor versão. Com equipamentos de alta qualidade, ambiente motivador e acompanhamento profissional, oferecemos a estrutura ideal para treinos de musculação, condicionamento físico e qualidade de vida. Aqui, cada treino é um passo em direção aos seus objetivos.
+          A Black Edition Gym é uma academia moderna, criada para quem busca
+          superar limites e alcançar a sua melhor versão. Com equipamentos de
+          alta qualidade, ambiente motivador e acompanhamento profissional,
+          oferecemos a estrutura ideal para treinos de musculação,
+          condicionamento físico e qualidade de vida. Aqui, cada treino é um
+          passo em direção aos seus objetivos.
         </p>
         <p class="lead">
           <a href="#" class="btn btn-lg btn-light fw-bold border-white bg-white"
